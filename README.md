@@ -1,10 +1,16 @@
 # n8n Guide
 
+## Installation:
+
 ```bash
-docker compose up -y
+git clone https://github.com/NuevaZen/n8n-setup.git
+
+cd ./n8n-setup
+
+docker compose up -d
 ```
 
-# Cloudflare Tunnels:
+# Cloudflare Tunnels (Optional):
 ```bash
 docker run -d --network host cloudflare/cloudflared:latest tunnel --no-autoupdate run --token <CLOUDFLARE_TOKEN>
 ```
